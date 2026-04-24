@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  lfi-challenge:
+    build: .
+    container_name: lfi-challenge-web
+    ports:
+      - "8003:80"
+    restart: unless-stopped
